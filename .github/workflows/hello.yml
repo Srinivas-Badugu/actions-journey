@@ -1,8 +1,0 @@
-name: First workflow to push into github
-on: push
-jobs:
-  greet_job:
-    runs-on: ubuntu-latest
-    steps:
-      - name: say hello from the workflow
-        run: echo "Welcome to Github Actions"
