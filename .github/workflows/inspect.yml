@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: checkout to the repositoy
-        uses: actions/checkou@v4
+        uses: actions/checkout@v4
       - name: prints the runner kernal details
         run: uname
       - name: list all the files in the repo
