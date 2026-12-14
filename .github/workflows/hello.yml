@@ -1,0 +1,8 @@
+name: Workflow to create a run for every push
+on: push
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: sample run 
+        run: echo "Hello from GitHub"
